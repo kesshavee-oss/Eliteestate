@@ -1,11 +1,36 @@
-<div align="center">
+# EliteEstates India - Luxury Real Estate
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A curated collection of the most prestigious properties across India.
 
-  <h1>Built with AI Studio</h2>
+## Deployment to Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+To deploy this application to Vercel, follow these steps:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. **Push to GitHub**: Upload your code to a GitHub repository.
+2. **Import to Vercel**:
+   - Go to [vercel.com](https://vercel.com).
+   - Click "Add New" -> "Project".
+   - Import your GitHub repository.
+3. **Configure Project**:
+   - **Framework Preset**: Vite (should be auto-detected).
+   - **Build Command**: `npm run build`.
+   - **Output Directory**: `dist`.
+4. **Deploy**: Click "Deploy".
 
-</div>
+### Client-Side Routing
+The `vercel.json` file is included to handle client-side routing (Single Page Application) by rewriting all requests to `index.html`.
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Tech Stack
+- React 19
+- Vite
+- Tailwind CSS
+- Lucide React
+- Framer Motion
+- Google Gemini API (for AI features)
